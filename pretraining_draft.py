@@ -7,7 +7,7 @@ from tqdm import tqdm
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator
 #%%
-file_path = "the-verdict.txt"
+file_path = "swahili_corpus.txt"
 with open(file_path, "r", encoding="utf-8") as file:
     text_data = file.read()
 
